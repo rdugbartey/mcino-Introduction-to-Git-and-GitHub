@@ -1,22 +1,2 @@
 curl -s https://api.github.com/repos/rdugbartey/mcino-Introduction-to-Git-and-GitHub | jq -r '.parent.clone_url'
-(base) rdugbartey@Richards-MacBook-Pro mcino-Introduction-to-Git-and-GitHub % git remote -v 
-origin  https://github.com/rdugbartey/mcino-Introduction-to-Git-and-GitHub.git (fetch)
-origin  https://github.com/rdugbartey/mcino-Introduction-to-Git-and-GitHub.git (push)
-(base) rdugbartey@Richards-MacBook-Pro mcino-Introduction-to-Git-and-GitHub % git push -u origin bug-fix-typo
-Enumerating objects: 5, done.
-Counting objects: 100% (5/5), done.
-Delta compression using up to 8 threads
-Compressing objects: 100% (3/3), done.
-Writing objects: 100% (3/3), 320 bytes | 320.00 KiB/s, done.
-Total 3 (delta 2), reused 0 (delta 0)
-remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
-remote: 
-remote: Create a pull request for 'bug-fix-typo' on GitHub by visiting:
-remote:      https://github.com/rdugbartey/mcino-Introduction-to-Git-and-GitHub/pull/new/bug-fix-typo
-remote: 
-To https://github.com/rdugbartey/mcino-Introduction-to-Git-and-GitHub.git
- * [new branch]      bug-fix-typo -> bug-fix-typo
-Branch 'bug-fix-typo' set up to track remote branch 'bug-fix-typo' from 'origin'.
-(base) rdugbartey@Richards-MacBook-Pro mcino-Introduction-to-Git-and-GitHub % git push -u origin bug-fix-typo
-Branch 'bug-fix-typo' set up to track remote branch 'bug-fix-typo' from 'origin'.
-Everything up-to-date
+https://github.com/rdugbartey/mcino-Introduction-to-Git-and-GitHub.git
